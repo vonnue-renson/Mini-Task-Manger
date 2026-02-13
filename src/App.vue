@@ -7,5 +7,4 @@ const store = useTestStore()
 
 <template>
   <button @click="store.increment">Count: {{ store.count }}</button>
-  <button class="bg-blue-600 text-white px-4 py-2 rounded">Tailwind Test</button>
 </template>
